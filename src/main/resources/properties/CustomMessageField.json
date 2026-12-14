@@ -1,0 +1,193 @@
+[{
+    "title" : "@@custommessage.field.config@@",
+    "properties" : [{
+        "name" : "id",
+        "label" : "@@form.textfield.id@@",
+        "type" : "autocomplete",
+        "required" : "True",
+        "regex_validation" : "^[a-zA-Z0-9_]+$",
+        "validation_message" : "@@form.textfield.invalidId@@",
+        "options_callback" : "FormBuilder.getAllFieldOptions"
+    },{
+        "name" : "label",
+        "label" : "@@form.textfield.label@@",
+        "type" : "textfield",
+        "value" : "Message"
+    },{
+        "name" : "showLabel",
+        "label" : "@@custommessage.field.showLabel@@",
+        "type" : "checkbox",
+        "options" : [{ "value" : "true", "label" : "" }]
+    },{
+        "name" : "type",
+        "label" : "@@custommessage.type@@",
+        "type" : "selectbox",
+        "value" : "info",
+        "options" : [
+            { "value" : "info", "label" : "@@custommessage.type.info@@" },
+            { "value" : "success", "label" : "@@custommessage.type.success@@" },
+            { "value" : "warning", "label" : "@@custommessage.type.warning@@" },
+            { "value" : "danger", "label" : "@@custommessage.type.danger@@" },
+            { "value" : "neutral", "label" : "@@custommessage.type.neutral@@" },
+            { "value" : "custom", "label" : "@@custommessage.type.custom@@" }
+        ]
+    },{
+        "name" : "title",
+        "label" : "@@custommessage.title@@",
+        "description" : "@@custommessage.field.tokens.desc@@",
+        "type" : "textfield"
+    },{
+        "name" : "message",
+        "label" : "@@custommessage.message@@",
+        "description" : "@@custommessage.field.message.desc@@",
+        "type" : "htmleditor"
+    },{
+        "name" : "liveUpdate",
+        "label" : "@@custommessage.field.liveUpdate@@",
+        "description" : "@@custommessage.field.liveUpdate.desc@@",
+        "type" : "checkbox",
+        "value" : "true",
+        "options" : [{ "value" : "true", "label" : "" }]
+    }]
+},{
+    "title" : "@@custommessage.appearance@@",
+    "properties" : [{
+        "name" : "style",
+        "label" : "@@custommessage.style@@",
+        "type" : "selectbox",
+        "value" : "soft",
+        "options" : [
+            { "value" : "soft", "label" : "@@custommessage.style.soft@@" },
+            { "value" : "outline", "label" : "@@custommessage.style.outline@@" },
+            { "value" : "solid", "label" : "@@custommessage.style.solid@@" },
+            { "value" : "banner", "label" : "@@custommessage.style.banner@@" },
+            { "value" : "toast", "label" : "@@custommessage.style.toast@@" },
+            { "value" : "minimal", "label" : "@@custommessage.style.minimal@@" }
+        ]
+    },{
+        "name" : "position",
+        "label" : "@@custommessage.position@@",
+        "type" : "selectbox",
+        "value" : "top-right",
+        "control_field" : "style",
+        "control_value" : "toast",
+        "control_use_regex" : "false",
+        "options" : [
+            { "value" : "top-right", "label" : "@@custommessage.position.topRight@@" },
+            { "value" : "top-center", "label" : "@@custommessage.position.topCenter@@" },
+            { "value" : "top-left", "label" : "@@custommessage.position.topLeft@@" },
+            { "value" : "bottom-right", "label" : "@@custommessage.position.bottomRight@@" },
+            { "value" : "bottom-center", "label" : "@@custommessage.position.bottomCenter@@" },
+            { "value" : "bottom-left", "label" : "@@custommessage.position.bottomLeft@@" }
+        ]
+    },{
+        "name" : "icon",
+        "label" : "@@custommessage.icon@@",
+        "description" : "@@custommessage.icon.desc@@",
+        "type" : "textfield"
+    },{
+        "name" : "accentColor",
+        "label" : "@@custommessage.accentColor@@",
+        "type" : "color",
+        "control_field" : "type",
+        "control_value" : "custom",
+        "control_use_regex" : "false"
+    },{
+        "name" : "backgroundColor",
+        "label" : "@@custommessage.backgroundColor@@",
+        "type" : "color",
+        "control_field" : "type",
+        "control_value" : "custom",
+        "control_use_regex" : "false"
+    },{
+        "name" : "textColor",
+        "label" : "@@custommessage.textColor@@",
+        "type" : "color",
+        "control_field" : "type",
+        "control_value" : "custom",
+        "control_use_regex" : "false"
+    },{
+        "name" : "dismissible",
+        "label" : "@@custommessage.dismissible@@",
+        "type" : "checkbox",
+        "options" : [{ "value" : "true", "label" : "" }]
+    },{
+        "name" : "rememberDismiss",
+        "label" : "@@custommessage.rememberDismiss@@",
+        "description" : "@@custommessage.rememberDismiss.desc@@",
+        "type" : "checkbox",
+        "control_field" : "dismissible",
+        "control_value" : "true",
+        "control_use_regex" : "false",
+        "options" : [{ "value" : "true", "label" : "" }]
+    },{
+        "name" : "autoHide",
+        "label" : "@@custommessage.autoHide@@",
+        "description" : "@@custommessage.autoHide.desc@@",
+        "type" : "textfield",
+        "regex_validation" : "^[0-9]*$"
+    },{
+        "name" : "cssClass",
+        "label" : "@@custommessage.cssClass@@",
+        "type" : "textfield"
+    }]
+},{
+    "title" : "@@custommessage.rules@@",
+    "properties" : [{
+        "name" : "displayMode",
+        "label" : "@@custommessage.field.displayMode@@",
+        "type" : "selectbox",
+        "value" : "all",
+        "options" : [
+            { "value" : "all", "label" : "@@custommessage.field.displayMode.all@@" },
+            { "value" : "add", "label" : "@@custommessage.field.displayMode.add@@" },
+            { "value" : "edit", "label" : "@@custommessage.field.displayMode.edit@@" },
+            { "value" : "editable", "label" : "@@custommessage.field.displayMode.editable@@" },
+            { "value" : "view", "label" : "@@custommessage.field.displayMode.view@@" }
+        ]
+    },{
+        "name" : "conditionField",
+        "label" : "@@custommessage.field.conditionField@@",
+        "description" : "@@custommessage.field.conditionField.desc@@",
+        "type" : "autocomplete",
+        "options_callback" : "FormBuilder.getAllFieldOptions"
+    },{
+        "name" : "operator",
+        "label" : "@@custommessage.field.operator@@",
+        "type" : "selectbox",
+        "value" : "always",
+        "options" : [
+            { "value" : "always", "label" : "@@custommessage.op.always@@" },
+            { "value" : "equals", "label" : "@@custommessage.op.equals@@" },
+            { "value" : "notEquals", "label" : "@@custommessage.op.notEquals@@" },
+            { "value" : "contains", "label" : "@@custommessage.op.contains@@" },
+            { "value" : "notContains", "label" : "@@custommessage.op.notContains@@" },
+            { "value" : "in", "label" : "@@custommessage.op.in@@" },
+            { "value" : "notIn", "label" : "@@custommessage.op.notIn@@" },
+            { "value" : "empty", "label" : "@@custommessage.op.empty@@" },
+            { "value" : "notEmpty", "label" : "@@custommessage.op.notEmpty@@" },
+            { "value" : "greaterThan", "label" : "@@custommessage.op.greaterThan@@" },
+            { "value" : "lessThan", "label" : "@@custommessage.op.lessThan@@" }
+        ]
+    },{
+        "name" : "compareValue",
+        "label" : "@@custommessage.field.compareValue@@",
+        "description" : "@@custommessage.field.compareValue.desc@@",
+        "type" : "textfield"
+    },{
+        "name" : "showFrom",
+        "label" : "@@custommessage.showFrom@@",
+        "description" : "@@custommessage.date.desc@@",
+        "type" : "textfield"
+    },{
+        "name" : "showTo",
+        "label" : "@@custommessage.showTo@@",
+        "description" : "@@custommessage.date.desc@@",
+        "type" : "textfield"
+    },{
+        "name" : "audience",
+        "label" : "@@custommessage.audience@@",
+        "description" : "@@custommessage.audience.desc@@",
+        "type" : "textfield"
+    }]
+}]
